@@ -25,7 +25,7 @@ It is simple just use your mouse and click on the boxes and try to beat the AI
 
 # Game Testing
 ## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
+![Screenshot (43)](https://github.com/Carlover21/TicTacTow-Game/assets/82425897/f2615df8-8934-4254-86ee-2e663ca25ef7)
 
 ## Screen Shots
 *At least 4 screen shots Game start, middle and end
