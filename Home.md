@@ -28,15 +28,34 @@ It is simple just use your mouse and click on the boxes and try to beat the AI
 ![Screenshot (43)](https://github.com/Carlover21/TicTacTow-Game/assets/82425897/f2615df8-8934-4254-86ee-2e663ca25ef7)
 
 ## Screen Shots
-*At least 4 screen shots Game start, middle and end
+*At least 4 screenshots Game start, middle, and end
 Game start
+
+
 ![Screenshot (39)](https://github.com/Carlover21/TicTacTow-Game/assets/82425897/0685d983-a4ea-48b2-8f26-1bbbc5d23047)
+
+
+
+
+
 Mid Game
+
+
+
+
 ![Screenshot (43)](https://github.com/Carlover21/TicTacTow-Game/assets/82425897/f2615df8-8934-4254-86ee-2e663ca25ef7)
+
+
+
 Player wins 
+
+
 ![Screenshot (44)](https://github.com/Carlover21/TicTacTow-Game/assets/82425897/ee558a04-141b-4d50-a9b5-09ca6c82aa9a)
 
+
 AI wins
+
+
 ![Screenshot (45)](https://github.com/Carlover21/TicTacTow-Game/assets/82425897/e434724c-3527-49a1-ba34-e1baef915df5)
 
 *A live demonstration or video of winning the game*
