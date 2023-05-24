@@ -14,13 +14,14 @@ It is simple just use your mouse and click on the boxes and try to beat the AI
 
 
 ## Game Use Case Diagram 
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 
-## Use Case Descriptions 
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+![Screenshot (48)](https://github.com/Carlover21/TicTacTow-Game/assets/82425897/bd2ee828-e2c4-4051-bc03-f853d968d52d)
+
+
+
 
 ## Game Class Diagram 
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
+![Screenshot (50)](https://github.com/Carlover21/TicTacTow-Game/assets/82425897/39357057-33aa-4d12-8020-212b69834cec)
 
 
 # Game Testing
